@@ -2,7 +2,7 @@
 This application demonstrates Watson API capabilities using which we can build solution specific to domain. It makes use of Watson Knowledge Studio, Natural Language Understanding.
 
 ## Links
-Code: https://github.ibm.com/IBMDigital/Procurement-System
+Code: https://github.com/ragudiko/wks-nlu-sms-analysis
 
 ## Introduction
 In this developer journey we will guide to develop solution using wks-nlu. Post understanding this wiki user will be able to perform the below tasks.
@@ -15,7 +15,11 @@ In this developer journey we will guide to develop solution using wks-nlu. Post 
 1. User will feed the sms from which he wants to extract entity info from sms.
 2. The offer, offer period, merchant etc are fetched as json.
 
+## Included components
 
+1. Watson Knowledge Studio
+2. Natural Language Understanding
+3. java client
 
 
 
