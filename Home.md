@@ -12,11 +12,11 @@ Cognitive
 
 # Introduction
 
-In this developer journey we will guide to develop solution using wks-nlu. Post understanding this wiki user will be able to perform the below tasks.
+In this developer journey we will guide the user to develop a solution using Watson Knowledge Studio and Watson Natural Language Understanding. Specifically, it will take the user through the steps to complete the following tasks:
 
-1. Using Watson Knowledge Studio user can create and train the machine learning model using human annotated documents.
-2. User will be able to integrate the machine model into NLU service.
-3. User can extract domain specific entities using this NLU service.
+1. Using Watson Knowledge Studio to create and train the machine learning model using human annotated documents.
+2. Integrating the machine model into a NLU service.
+3. Extracting domain specific entities using this NLU service.
 
 # Author
 
