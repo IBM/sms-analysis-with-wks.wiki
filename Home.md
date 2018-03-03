@@ -36,27 +36,15 @@ N/A
 
 # Overview
 
-In November 2017 IBM announced the availability of the new Watson Salesforce SDK, it is just one of the many exciting things resulting from the IBM & Salesforce partnership. An SDK is an important tool in a developer's toolbox. The Watson Salesforce SDK allows Salesforce developers to integrate Watson AI into their Salesforce applications more easily than ever before. In simple terms, its a bunch of pre-packaged code that developers can use to quickly to properly access the Watson APIs. Using an SDK saves a developer immeasurable time and frustration. Integrating Watson using the Apex codebase typically requires hundreds of lines of code to be written. Using the SDK, you can accomplish the same feat with as few as five lines of code! 
+This code pattern describes how to analyze SMS messages with Watson Knowledge Studio (WKS) and Watson's Natural Language Understanding (NLU) capability to extract entities in the data. Current natural language processing techniques cannot extract or interpret data that is domain or industry specific. The data (entities) represent different meaning in different domains. The best answer to such a problem is IBM's Watson Knowledge Studio. 
 
-In this code pattern we will be using the new [Watson Salesforce SDK](https://github.com/watson-developer-cloud/salesforce-sdk) by interacting with various Watson APIs in [Apex](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_intro_what_is_apex.htm), a Salesforce specific programming language. The Watson Salesforce SDK currently supports:
+After completing this code pattern, the user will learn how to:
 
-* IBM Conversation V1
-* IBM Discovery V1
-* IBM Language Translator V2
-* IBM Natural Language Classifier V1
-* IBM Natural Language Understanding V1
-* IBM Personality Insights V3
-* IBM Speech To Text V1
-* IBM Text To Speech V1
-* IBM Tone Analyzer V3
-* IBM Visual Recognition V3
-
-When the reader has completed this code pattern, they will understand how to:
-
-* Create a Salesforce account.
-* Install the Watson Salesforce SDK.
-* Use the Watson Salesforce SDK to make calls to Watson Visual Recognition, Watson Discovery, and Watson Tone Analyzer APIs.
-* Use the Lightning UI debugger to view the results of the APIs.
+* Upload a corpus with WKS
+* Import types to WKS
+* Use WKS to create a model
+* Deploy a WKS model to NLU
+* Call NLU APIs with a WKS model specified
 
 # Flow
 
