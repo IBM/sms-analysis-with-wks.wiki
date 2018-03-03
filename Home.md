@@ -1,10 +1,10 @@
 # Short Name
 
-Use Watson Services with Salesforce Apps
+Analyzing SMS messages with Watson Knowledge Studio
 
 # Short Description
 
-This application demonstrates Watson API capabilities using which we can build solution specific to domain. It makes use of Watson Knowledge Studio, Natural Language Understanding.
+This code pattern demonstrates how Watson Knowledge Studio can be used to build a custom model to better categorize SMS message content. This model supplements the capabilities already provided by Watson Natural Language Understanding.
 
 # Offering Type
 
