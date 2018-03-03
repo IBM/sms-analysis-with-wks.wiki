@@ -48,7 +48,7 @@ After completing this code pattern, the user will learn how to:
 
 # Flow
 
-![](https://raw.githubusercontent.com/IBM/sms-analysis-with-wks/master/images/architecture.png)
+![](https://github.com/IBM/sms-analysis-with-wks/blob/master/doc/source/images/architecture.png)
 
 1. The user provides the client with an SMS message to be analyzed.
 2. The client sends the SMS to Watson NLU for analysis, specifying which machine learning WKS model to use.
