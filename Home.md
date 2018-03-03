@@ -20,11 +20,11 @@ In this developer journey we will guide to develop solution using wks-nlu. Post 
 
 # Author
 
-By [Steve Martinelli](https://developer.ibm.com/code/community/advocates/stevemar)
+By [Rajesh Gudikoti](https://www.linkedin.com/in/rajesh-gudikoti-2b20028/) and [Rich Hagarty](https://developer.ibm.com/code/community/advocates/rich.hagarty)
 
 # Code
 
-* https://github.com/IBM/watson-and-salesforce
+* https://github.com/IBM/sms-analysis-with-wks
 
 # Demo
 
@@ -32,7 +32,7 @@ N/A
 
 # Video
 
-* https://www.youtube.com/watch?v=MyNiHnVgZ1s
+!!! COMING
 
 # Overview
 
@@ -60,10 +60,12 @@ When the reader has completed this code pattern, they will understand how to:
 
 # Flow
 
-![](https://raw.githubusercontent.com/IBM/watson-and-salesforce/master/images/architecture.png)
+![](https://raw.githubusercontent.com/IBM/sms-analysis-with-wks/master/images/architecture.png)
 
-1. User will feed the sms from which he wants to extract entity info from sms.
-2. The offer, offer period, merchant etc are fetched as json.
+1. The user provides the client with an SMS message to be analyzed.
+2. The client sends the SMS to Watson NLU for analysis, specifying which machine learning WKS model to use.
+3. Watson NLU extracts the domain specific entities and returns the results to the client.
+4. The client renders the results to the user.
 
 ## Included components
 
@@ -72,22 +74,15 @@ When the reader has completed this code pattern, they will understand how to:
 
 * [Watson Visual Recognition](https://www.ibm.com/watson/developercloud/visual-recognition.html): Visual Recognition understands the contents of images - visual concepts tag the image, find human faces, approximate age and gender, and find similar images in a collection.
 * [IBM Watson Discovery](https://www.ibm.com/watson/developercloud/discovery.html): A cognitive search and content analytics engine for applications to identify patterns, trends, and actionable insights.
-* [IBM Watson Tone Analyzer](https://www.ibm.com/watson/developercloud/speech-to-text.html): Uses linguistic analysis to detect communication tones in written text.
 
 ## Featured Technologies
 
-* [Salesforce DX](https://login.salesforce.com): An integrated, end-to-end platform designed for high-performance agile development.
-* [Apex](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_dev_guide.htm): A strongly typed, object-oriented programming language that allows developers to execute flow and transaction control statements on the Lightning Platform server, in conjunction with calls to the API.
+* [Artificial Intelligence](https://medium.com/ibm-data-science-experience): Artificial intelligence can be applied to disparate solution spaces to deliver disruptive technologies.
 
 # Blog
 
-* https://developer.ibm.com/code/?p=32176&preview=1&_ppp=97a6584e56
+* http://bit.ly/2x23ye3
 
 # Links
 
-* [Demo on Youtube](https://www.youtube.com/watch?v=MyNiHnVgZ1sI)
-* [Blog introducing the IBM Watson SDK for Salesforce](https://developer.salesforce.com/blogs/2017/11/introducing-ibm-watson-sdk-salesforce.html)
-* [Lab about Watson Disovery with the Watson Salesforce SDK](https://github.com/watson-developer-cloud/salesforce-sdk/tree/master/examples/discovery)
-* [Lab about Watson Conversation with the Watson Salesforce SDK](https://github.com/watson-developer-cloud/salesforce-sdk/tree/master/examples/conversation)
-* [Useful SXFD CLI commands](http://matheusgoncalves.com/salesforce-dx-useful-cli-commands/)
-* [How to enable Dev Hub in your production Salesforce org](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_enable_devhub.htm)
+*
