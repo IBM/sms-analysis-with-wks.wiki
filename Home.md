@@ -74,4 +74,6 @@ After completing this code pattern, the user will learn how to:
 
 # Links
 
-*
+* [Watson Java SDK](https://github.com/watson-developer-cloud/java-sdk)
+* [Teaching Watson to think like a subject matter expert](https://developer.ibm.com/dwblog/2018/watson-knowledge-studio-nlp-supervised-machine-learning/)
+* [Using IBM Watson Knowledge Studio to Train Machine Learning Models](http://thelousylinguist.blogspot.ca/2017/03/using-ibm-watson-knowledge-studio-to.html)
