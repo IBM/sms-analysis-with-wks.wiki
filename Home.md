@@ -32,7 +32,7 @@ N/A
 
 # Video
 
-* https://ibm.ent.box.com/file/281466957474
+* https://youtu.be/lwW97UQj0RM
 
 # Overview
 
