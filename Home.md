@@ -20,7 +20,7 @@ In this developer journey we will guide the user to develop a solution using Wat
 
 # Author
 
-By [Rajesh Gudikoti](https://www.linkedin.com/in/rajesh-gudikoti-2b20028/) and [Rich Hagarty](https://developer.ibm.com/code/community/advocates/rich.hagarty)
+By [Rajesh Gudikoti](https://developer.ibm.com/code/community/advocates/ragudiko), [Ramesh Poomalai](https://developer.ibm.com/code/community/advocates/ramesh.poomalai), and [Rich Hagarty](https://developer.ibm.com/code/community/advocates/rich.hagarty)
 
 # Code
 
